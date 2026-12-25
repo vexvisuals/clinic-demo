@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="theme-color" content="#0C2B2E">
+<title>عيادة بسمة لطب الأسنان — المنصورة</title>
+<meta name="description" content="عيادة بسمة لطب وتجميل الأسنان في المنصورة. كشف وتشخيص، تقويم، زراعة، تبييض. فرعين، وحجز مباشر على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0C2B2E; --ink2:#41605F; --ink3:#6E8785;
+  --teal:#0E7C6B; --teal-d:#0A5D50; --mint:#EAF6F2; --mint2:#D6ECE5;
+  --line:#DDEAE6; --bg:#FFFFFF; --wash:#F6FBF9;
+  --wa:#17914F; --wa-d:#0E7440;
+  --gold:#E3A32B;
+  --r:16px; --r-lg:22px;
+  --shadow:0 1px 2px rgba(12,43,46,.05), 0 10px 26px -18px rgba(12,43,46,.35);
+  --font:"IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--font); font-size:16px; line-height:1.65;
+  padding-bottom:calc(84px + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+img,svg{max-width:100%}
+a{color:inherit; text-decoration:none}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0; list-style:none}
+b,strong{font-weight:700}
+.wrap{width:100%; max-width:760px; margin-inline:auto; padding-inline:18px}
+section{padding-block:34px; scroll-margin-top:112px}
+.sec-wash{background:var(--wash); border-block:1px solid var(--line)}
+
+/* ---------- demo strip ---------- */
+.strip{
+  background:var(--ink); color:#CFE6E0; font-size:12px; letter-spacing:.2px;
+  text-align:center; padding:6px 14px;
+}
+.strip b{color:#fff; font-weight:600}
+
+/* ---------- header ---------- */
+.hdr{
+  position:sticky; top:0; z-index:40; background:#fff;
+  border-bottom:1px solid var(--line);
+}
+.hdr-in{display:flex; align-items:center; justify-content:space-between; gap:12px; height:60px}
+.brand{display:flex; align-items:center; gap:10px; min-width:0}
+.mark{
+  width:38px; height:38px; flex:0 0 38px; border-radius:12px;
+  background:linear-gradient(160deg,var(--teal),var(--teal-d));
+  color:#fff; display:grid; place-items:center;
+  font-weight:700; font-size:19px; line-height:1;
+}
+.brand-txt{display:flex; flex-direction:column; min-width:0}
+.brand-txt strong{font-size:16px; line-height:1.25; font-weight:700}
+.brand-txt small{font-size:11.5px; color:var(--ink3); line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.hdr-call{
+  width:44px; height:44px; flex:0 0 44px; border-radius:50%;
+  border:1px solid var(--line); display:grid; place-items:center; color:var(--teal-d);
+  background:var(--mint);
+}
+.chips{
+  display:flex; gap:8px; overflow-x:auto; padding-block:0 10px;
+  scrollbar-width:none; -webkit-overflow-scrolling:touch;
+  -webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent);
+  mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent);
+}
+.chips::-webkit-scrollbar{display:none}
+.chips a{
+  flex:0 0 auto; font-size:13.5px; font-weight:500; color:var(--ink2);
+  padding:0 14px; min-height:40px; display:inline-flex; align-items:center; border:1px solid var(--line); border-radius:999px; background:#fff;
+}
+.chips a:active{background:var(--mint)}
+
+/* ---------- hero ---------- */
+.hero{padding-block:26px 30px; background:
+  radial-gradient(120% 90% at 100% 0%, #EAF6F2 0%, rgba(234,246,242,0) 58%),
+  linear-gradient(180deg,#FFFFFF 0%, #F8FCFA 100%);
+}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600;
+  color:var(--teal-d); background:var(--mint); border:1px solid var(--mint2);
+  padding:6px 12px; border-radius:999px;
+}
+.hero h1{
+  margin-top:16px; font-size:33px; line-height:1.24; font-weight:700; letter-spacing:-.4px;
+}
+.hero h1 span{color:var(--teal)}
+.lead{margin-top:12px; font-size:16px; color:var(--ink2); max-width:34ch}
+.rate{display:flex; align-items:center; gap:7px; margin-top:14px; font-size:13.5px; color:var(--ink2)}
+.stars{color:var(--gold); letter-spacing:1px; font-size:14px}
+.rate strong{color:var(--ink)}
+.cta-row{display:flex; gap:10px; margin-top:20px; flex-wrap:wrap}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  min-height:52px; padding:0 20px; border-radius:14px; font-weight:700; font-size:16px;
+  border:1px solid transparent; transition:transform .12s ease, background .15s ease;
+}
+.btn:active{transform:scale(.985)}
+.btn-wa{background:var(--wa); color:#fff; flex:1 1 210px; box-shadow:0 10px 20px -14px rgba(23,145,79,.9)}
+.btn-ghost{background:#fff; color:var(--teal-d); border-color:var(--mint2); flex:0 1 auto}
+.btn-lg{width:100%; min-height:56px; font-size:17px}
+.trust{display:flex; flex-wrap:wrap; gap:6px 16px; margin-top:20px; font-size:13px; color:var(--ink3)}
+.trust li{position:relative; padding-inline-start:16px}
+.trust li::before{
+  content:""; position:absolute; inset-inline-start:0; top:8px; width:7px; height:7px;
+  border-radius:50%; background:var(--teal); opacity:.55;
+}
+
+/* ---------- section heads ---------- */
+.head{margin-bottom:18px}
+.kicker{font-size:12px; font-weight:700; letter-spacing:1.4px; color:var(--teal); text-transform:uppercase}
+h2{font-size:24px; line-height:1.3; font-weight:700; letter-spacing:-.2px; margin-top:6px}
+.sub{margin-top:7px; font-size:14.5px; color:var(--ink2); max-width:46ch}
+
+/* ---------- services ---------- */
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.svc{
+  background:#fff; border:1px solid var(--line); border-radius:var(--r);
+  padding:15px 14px; box-shadow:var(--shadow);
+}
+.svc-ico{
+  width:40px; height:40px; border-radius:12px; background:var(--mint);
+  color:var(--teal-d); display:grid; place-items:center; margin-bottom:11px;
+}
+.svc h3{font-size:15.5px; font-weight:700; line-height:1.35}
+.svc p{margin-top:5px; font-size:13px; color:var(--ink2); line-height:1.6}
+.more{margin-top:12px; font-size:13.5px; color:var(--ink3)}
+
+/* ---------- cases ---------- */
+.case{
+  display:flex; gap:12px; align-items:flex-start; background:#fff;
+  border:1px solid var(--line); border-radius:var(--r); padding:15px 14px; box-shadow:var(--shadow);
+}
+.case + .case{margin-top:10px}
+.case-n{
+  flex:0 0 38px; height:38px; border-radius:11px; background:var(--mint);
+  color:var(--teal-d); display:grid; place-items:center; font-weight:700; font-size:14px;
+}
+.case h3{font-size:15px; font-weight:700}
+.case p{margin-top:3px; font-size:13.5px; color:var(--ink2)}
+.tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:9px}
+.tag{
+  font-size:11.5px; font-weight:600; color:var(--teal-d); background:var(--mint);
+  border-radius:999px; padding:3px 9px;
+}
+
+/* ---------- before / after ---------- */
+.note{
+  display:flex; gap:9px; align-items:flex-start; font-size:12.5px; color:var(--ink2);
+  background:var(--mint); border:1px solid var(--mint2); border-radius:12px;
+  padding:10px 12px; margin-bottom:16px; line-height:1.55;
+}
+.note svg{flex:0 0 16px; margin-top:2px; color:var(--teal-d)}
+.ba{margin:0}
+.ba + .ba{margin-top:16px}
+.ba-pair{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+.ph{
+  position:relative; aspect-ratio:4/5; border-radius:14px; overflow:hidden;
+  background:
+    linear-gradient(145deg,#EDF5F2 0%, #E2EEEA 55%, #DCEAE5 100%);
+  border:1px solid var(--line);
+  display:grid; place-items:center;
+}
+.ph::after{
+  content:""; position:absolute; inset:8px; border:1px dashed #BFD6D0; border-radius:10px;
+}
+.ph-ico{color:#9BBAB3; opacity:.9}
+.ph-tag{
+  position:absolute; bottom:10px; inset-inline-start:50%; transform:translateX(50%);
+  font-size:11.5px; font-weight:700; color:#4F6E68; background:rgba(255,255,255,.92);
+  border-radius:999px; padding:2px 10px;
+}
+.ph-after{background:linear-gradient(145deg,#E8F6F1 0%, #DAF0E7 55%, #CFEBE0 100%)}
+.ph-after .ph-tag{background:rgba(255,255,255,.95); color:var(--teal-d)}
+.ba figcaption{margin-top:7px; font-size:13px; color:var(--ink2)}
+.ba figcaption b{color:var(--ink); font-weight:600}
+
+/* ---------- reviews ---------- */
+.rev{
+  background:#fff; border:1px solid var(--line); border-radius:var(--r);
+  padding:15px 15px 14px; box-shadow:var(--shadow);
+}
+.rev + .rev{margin-top:10px}
+.rev p{font-size:14px; line-height:1.7}
+.rev-who{display:flex; align-items:center; gap:9px; margin-top:11px}
+.av{
+  width:32px; height:32px; flex:0 0 32px; border-radius:50%; background:var(--mint2);
+  color:var(--teal-d); display:grid; place-items:center; font-size:13px; font-weight:700;
+}
+.rev-who strong{font-size:13.5px}
+.rev-who .stars{font-size:11px; margin-inline-start:auto}
+
+/* ---------- prices ---------- */
+.price{background:#fff; border:1px solid var(--line); border-radius:var(--r-lg); padding:6px 16px; box-shadow:var(--shadow)}
+.price li{display:flex; align-items:baseline; gap:10px; padding:13px 0; border-bottom:1px solid var(--line)}
+.price li:last-child{border-bottom:0}
+.price span{font-size:14.5px}
+.price .dots{flex:1; border-bottom:1px dotted #C9DBD6; transform:translateY(-4px)}
+.price b{font-size:15px; color:var(--teal-d); white-space:nowrap}
+.fine{margin-top:12px; font-size:12.5px; color:var(--ink3); line-height:1.65}
+
+/* ---------- branches ---------- */
+.br{
+  background:#fff; border:1px solid var(--line); border-radius:var(--r-lg);
+  padding:16px; box-shadow:var(--shadow);
+}
+.br + .br{margin-top:12px}
+.br-top{display:flex; align-items:center; gap:10px}
+.br h3{font-size:16px; font-weight:700}
+.br .pill{
+  margin-inline-start:auto; font-size:11.5px; font-weight:600; color:var(--teal-d);
+  background:var(--mint); border-radius:999px; padding:3px 10px;
+}
+.br p{margin-top:8px; font-size:13.5px; color:var(--ink2)}
+.br .hours{margin-top:6px; font-size:13px; color:var(--ink3)}
+.br-actions{display:flex; gap:8px; margin-top:13px}
+.mini{
+  display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:0 14px;
+  border-radius:11px; font-size:13.5px; font-weight:600;
+  border:1px solid var(--line); color:var(--ink); background:#fff;
+}
+.mini-wa{background:var(--wa); color:#fff; border-color:var(--wa)}
+
+/* ---------- booking ---------- */
+.book{background:linear-gradient(180deg,#F4FBF8 0%, #EAF6F2 100%); border-top:1px solid var(--line)}
+.steps{margin:18px 0 20px; display:grid; gap:10px}
+.steps li{display:flex; gap:11px; align-items:flex-start; background:rgba(255,255,255,.75); border:1px solid #DDEDE7; border-radius:14px; padding:12px 13px}
+.steps b{
+  flex:0 0 26px; height:26px; border-radius:50%; background:var(--teal); color:#fff;
+  display:grid; place-items:center; font-size:13px; font-weight:700;
+}
+.steps strong{display:block; font-size:14.5px}
+.steps span{display:block; font-size:13px; color:var(--ink2); margin-top:1px}
+.book .btn-ghost{margin-top:10px; width:100%}
+.book-hours{margin-top:14px; font-size:13px; color:var(--ink2); text-align:center}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink); color:#B9D3CE; padding:26px 0 calc(26px + env(safe-area-inset-bottom))}
+footer .fname{color:#fff; font-weight:700; font-size:16px}
+footer p{font-size:13px; margin-top:6px; line-height:1.7}
+footer .flinks{display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:12px; font-size:13.5px; color:#DFF0EB}
+footer .flinks a{display:inline-flex; align-items:center; min-height:40px}
+footer .fine-print{margin-top:18px; font-size:11.5px; color:#7F9C97; border-top:1px solid rgba(255,255,255,.1); padding-top:12px}
+
+/* ---------- sticky bar ---------- */
+.bar{
+  position:fixed; inset-inline:0; bottom:0; z-index:60;
+  background:rgba(255,255,255,.97); border-top:1px solid var(--line);
+  padding:9px 14px calc(9px + env(safe-area-inset-bottom));
+  display:flex; gap:9px; align-items:center;
+  box-shadow:0 -10px 24px -20px rgba(12,43,46,.6);
+}
+.bar .btn-wa{flex:1; min-height:50px; font-size:16px}
+.bar .call{
+  flex:0 0 50px; width:50px; height:50px; border-radius:13px; display:grid; place-items:center;
+  border:1px solid var(--mint2); color:var(--teal-d); background:var(--mint);
+}
+
+@media (min-width:600px){
+  .hero h1{font-size:40px}
+  h2{font-size:28px}
+  .grid2{grid-template-columns:repeat(3,1fr)}
+  .ba-pair{grid-template-columns:1fr 1fr; gap:12px}
+}
+@media (min-width:760px){
+  .ba-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  .ba + .ba{margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="strip"><b>نموذج تجريبي</b> — الاسم والأرقام والتقييمات توضيحية</div>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">ب</span>
+      <span class="brand-txt">
+        <strong>عيادة بسمة</strong>
+        <small>طب وتجميل الأسنان · المنصورة</small>
+      </span>
+    </a>
+    <a class="hdr-call" href="tel:+201507006930" aria-label="اتصل بالعيادة">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+    </a>
+  </div>
+  <nav class="chips wrap" aria-label="أقسام الصفحة">
+    <a href="#services">الخدمات</a>
+    <a href="#cases">حالات</a>
+    <a href="#results">قبل وبعد</a>
+    <a href="#reviews">آراء</a>
+    <a href="#prices">الأسعار</a>
+    <a href="#branches">الفروع</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        فرعين في المنصورة · كشف في نفس اليوم
+      </p>
+      <h1>ابتسامة تفرق معاك<br><span>من أول زيارة</span></h1>
+      <p class="lead">عيادة بسمة لطب وتجميل الأسنان. كشف دقيق بالأشعة، شغل نظيف، وسعر بتعرفه قبل ما نبدأ.</p>
+      <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> <strong>4.9</strong> <span>· 220 تقييم على جوجل</span></p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/201507006930?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A8%D8%B3%D9%85%D8%A9">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.56 3.75 1.53 5.28L2 22l5.02-1.68a9.8 9.8 0 0 0 5.02 1.38h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.47 2 12.04 2zm5.75 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.16-4.75-4.17-4.9-4.36-.14-.2-1.16-1.55-1.16-2.95 0-1.4.73-2.09 1-2.38.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.48.24.58.8 1.98.87 2.12.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.42.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.67.79 1.96.93.29.15.48.22.55.34.07.13.07.75-.17 1.43z"/></svg>
+          احجز على واتساب
+        </a>
+        <a class="btn btn-ghost" href="tel:+201507006930">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+          اتصل بينا
+        </a>
+      </div>
+      <ul class="trust">
+        <li>تعقيم لكل أداة</li>
+        <li>تقسيط على 6 شهور</li>
+        <li>مواعيد بالحجز مسبقًا</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="sec-wash">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">الخدمات</p>
+        <h2>اللي بنعمله في العيادة</h2>
+        <p class="sub">من الكشف العادي للزراعة والتقويم — كله تحت سقف واحد، وبنقولك السعر قبل ما نبدأ.</p>
+      </div>
+      <div class="grid2">
+        <article class="svc">
+          <div class="svc-ico" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.6 0-2.1.8-3.7.8-1.6 0-2.3-.6-3 1.2-.8 2.2-.2 4.3.6 6.4.6 1.4.8 3.5 1.3 4.9.2.8.6 1.4 1.3 1.4.9 0 1-.1 1.3-2.4.2-1.3.5-2 1.2-2s1 .7 1.2 2c.3 2.3.4 2.4 1.3 2.4.7 0 1.1-.6 1.3-1.4.5-1.4.7-3.5 1.3-4.9.8-2.1 1.4-4.2.6-6.4-.7-1.8-1.4-1.2-3-1.2-1.6 0-2.1-.8-3.7-.8z"/></svg>
+          </div>
+          <h3>كشف وتشخيص</h3>
+          <p>كشف كامل مع أشعة، وتقرير بكل اللي محتاج تعمله وترتيبه.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 3.6L17 8l-3.4 1.4L12 13l-1.6-3.6L7 8l3.4-1.4z"/><path d="M18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9z"/><path d="M6 15l.7 1.6L8 17.3l-1.3.7L6 19.6l-.7-1.6L4 17.3l1.3-.7z"/></svg>
+          </div>
+          <h3>تبييض أسنان</h3>
+          <p>جلسة واحدة، ودرجتين لون على الأقل — من غير حساسية زيادة.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="5" rx="1.4"/><rect x="3.5" y="13" width="17" height="5" rx="1.4"/><path d="M8 6v5M12 6v5M16 6v5M8 13v5M12 13v5M16 13v5"/></svg>
+          </div>
+          <h3>تقويم أسنان</h3>
+          <p>معدني وشفاف، مع خطة ومدة واضحة قبل ما تدفع أي حاجة.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5v6"/><path d="M9 6.2h6"/><path d="M9.5 9.5h5l-.5 3.5h-4z"/><path d="M10 13v2.2h4V13"/><path d="M10.2 15.2h3.6L13.4 21h-2.8z"/></svg>
+          </div>
+          <h3>زراعة أسنان</h3>
+          <p>زراعة فورية أو على مرحلتين، بضمان على الزرعة نفسها.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.6 0-2.1.8-3.7.8-1.6 0-2.3-.6-3 1.2-.8 2.2-.2 4.3.6 6.4.6 1.4.8 3.5 1.3 4.9.2.8.6 1.4 1.3 1.4.9 0 1-.1 1.3-2.4.2-1.3.5-2 1.2-2s1 .7 1.2 2c.3 2.3.4 2.4 1.3 2.4.7 0 1.1-.6 1.3-1.4.5-1.4.7-3.5 1.3-4.9.8-2.1 1.4-4.2.6-6.4-.7-1.8-1.4-1.2-3-1.2-1.6 0-2.1-.8-3.7-.8z"/><path d="M9.6 10.4h4.8"/></svg>
+          </div>
+          <h3>حشو وتجميل</h3>
+          <p>حشو بلون السن، وتجميل الواجهة الأمامية من غير ما تبان.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 2.5 7 13h4l-1 8.5L17.5 11h-4z"/></svg>
+          </div>
+          <h3>علاج عصب</h3>
+          <p>بنج موضعي وتخدير كامل لو محتاج، في جلسة أو اتنين بالكتير.</p>
+        </article>
+      </div>
+      <p class="more">وعندنا كمان: تنظيف وتلميع، خلع جراحي، تركيبات، وأسنان أطفال.</p>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">حالات</p>
+        <h2>حالات من العيادة</h2>
+        <p class="sub">كل حالة بنقول فيها المشكلة كانت إيه، اتعمل فيها إيه، وخدت قد إيه.</p>
+      </div>
+
+      <article class="case">
+        <span class="case-n" aria-hidden="true">01</span>
+        <div>
+          <h3>تزاحم في الأسنان الأمامية</h3>
+          <p>تقويم معدني 14 شهر، من غير خلع. النتيجة اتثبتت بـ retainer بعد كده.</p>
+          <div class="tags"><span class="tag">تقويم</span><span class="tag">14 شهر</span><span class="tag">بدون خلع</span></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <span class="case-n" aria-hidden="true">02</span>
+        <div>
+          <h3>ضرس مكسور من الجنب</h3>
+          <p>الضرس اتشال، وبعد 3 شهور اتعملت زراعة مكانه في جلستين.</p>
+          <div class="tags"><span class="tag">زراعة</span><span class="tag">3 جلسات</span></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <span class="case-n" aria-hidden="true">03</span>
+        <div>
+          <h3>تصبغات من الشاي والقهوة</h3>
+          <p>تنظيف وتلميع + تبييض في جلسة واحدة، واللون رجع درجتين.</p>
+          <div class="tags"><span class="tag">تبييض</span><span class="tag">جلسة واحدة</span></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <span class="case-n" aria-hidden="true">04</span>
+        <div>
+          <h3>ألم مستمر في ضرس خلفي</h3>
+          <p>التهاب في العصب، اتعمل علاج جذور في جلستين والألم وقف من الأول.</p>
+          <div class="tags"><span class="tag">علاج عصب</span><span class="tag">جلستين</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="results" class="sec-wash">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">قبل وبعد</p>
+        <h2>الفرق باين</h2>
+        <p class="sub">صور حالات حقيقية من العيادة، بموافقة المريض.</p>
+      </div>
+      <p class="note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <span>مكان الصور فاضي عن قصد في النموذج. بنحط هنا صور حالات العيادة نفسها — قبل وبعد — بعد موافقة المريض.</span>
+      </p>
+
+      <div class="ba-grid">
+        <figure class="ba">
+          <div class="ba-pair">
+            <div class="ph">
+              <svg class="ph-ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2.5"/><circle cx="12" cy="13" r="3.4"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>
+              <span class="ph-tag">قبل</span>
+            </div>
+            <div class="ph ph-after">
+              <svg class="ph-ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2.5"/><circle cx="12" cy="13" r="3.4"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>
+              <span class="ph-tag">بعد</span>
+            </div>
+          </div>
+          <figcaption><b>تبييض بالليزر</b> · جلسة واحدة · 4 درجات</figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-pair">
+            <div class="ph">
+              <svg class="ph-ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2.5"/><circle cx="12" cy="13" r="3.4"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>
+              <span class="ph-tag">قبل</span>
+            </div>
+            <div class="ph ph-after">
+              <svg class="ph-ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2.5"/><circle cx="12" cy="13" r="3.4"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>
+              <span class="ph-tag">بعد</span>
+            </div>
+          </div>
+          <figcaption><b>تقويم معدني</b> · 14 شهر</figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-pair">
+            <div class="ph">
+              <svg class="ph-ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2.5"/><circle cx="12" cy="13" r="3.4"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>
+              <span class="ph-tag">قبل</span>
+            </div>
+            <div class="ph ph-after">
+              <svg class="ph-ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2.5"/><circle cx="12" cy="13" r="3.4"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>
+              <span class="ph-tag">بعد</span>
+            </div>
+          </div>
+          <figcaption><b>زراعة سن أمامي</b> · 3 جلسات</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">آراء المرضى</p>
+        <h2>بيقولوا إيه عننا</h2>
+        <p class="sub">تقييمات من جوجل، من مرضى زاروا العيادة.</p>
+      </div>
+
+      <article class="rev">
+        <p>«كنت خايفة من علاج العصب جدًا، خلص في جلسة واحدة ومحستش بأي وجع بعدها.»</p>
+        <div class="rev-who"><span class="av" aria-hidden="true">م</span><strong>مريم عبد الله</strong><span class="stars" aria-label="5 من 5">★★★★★</span></div>
+      </article>
+
+      <article class="rev">
+        <p>«المواعيد مظبوطة. دخلت في معادي بالظبط، ومقعدتش أستنى ولا ربع ساعة.»</p>
+        <div class="rev-who"><span class="av" aria-hidden="true">أ</span><strong>أحمد صبري</strong><span class="stars" aria-label="5 من 5">★★★★★</span></div>
+      </article>
+
+      <article class="rev">
+        <p>«شرحوا لي كل خطوة وسعرها قبل ما نبدأ، ومفيش أي حاجة اتضافت بعدين.»</p>
+        <div class="rev-who"><span class="av" aria-hidden="true">ه</span><strong>هبة مصطفى</strong><span class="stars" aria-label="5 من 5">★★★★★</span></div>
+      </article>
+
+      <article class="rev">
+        <p>«ابني كان خايف من طبيب الأسنان، عاملوه بحنية وخلوه يضحك. بقى هو اللي بيطلب ييجي.»</p>
+        <div class="rev-who"><span class="av" aria-hidden="true">م</span><strong>محمود عادل</strong><span class="stars" aria-label="5 من 5">★★★★★</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="prices" class="sec-wash">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">الأسعار</p>
+        <h2>السعر قبل ما نبدأ</h2>
+        <p class="sub">الأسعار دي تقديرية. التكلفة النهائية بتتحدد بعد الكشف والأشعة، وبنكتبها لك قبل أي شغل.</p>
+      </div>
+
+      <ul class="price">
+        <li><span>كشف وتشخيص</span><i class="dots"></i><b>150 ج.م</b></li>
+        <li><span>تنظيف وتلميع</span><i class="dots"></i><b>500 ج.م</b></li>
+        <li><span>حشو تجميلي</span><i class="dots"></i><b>من 700 ج.م</b></li>
+        <li><span>علاج عصب</span><i class="dots"></i><b>من 1,800 ج.م</b></li>
+        <li><span>تبييض</span><i class="dots"></i><b>3,500 ج.م</b></li>
+        <li><span>تقويم أسنان</span><i class="dots"></i><b>من 18,000 ج.م</b></li>
+        <li><span>زراعة سن</span><i class="dots"></i><b>من 12,000 ج.م</b></li>
+      </ul>
+      <p class="fine">التقسيط متاح على 6 شهور بدون فوايد. الكشف بيخصم من تكلفة العلاج لو عملته في نفس الشهر.</p>
+    </div>
+  </section>
+
+  <section id="branches">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">الفروع</p>
+        <h2>فرعين في المنصورة</h2>
+        <p class="sub">نفس الفريق، نفس الأسعار، والمواعيد متاحة في الفرعين.</p>
+      </div>
+
+      <article class="br">
+        <div class="br-top">
+          <h3>فرع المشاية السفلية</h3>
+          <span class="pill">الفرع الرئيسي</span>
+        </div>
+        <p>المشاية السفلية، فوق صيدلية النور — الدور الثاني.</p>
+        <p class="hours">السبت للخميس: من 1 م لـ 9 م · الجمعة: من 2 م لـ 7 م</p>
+        <div class="br-actions">
+          <a class="mini" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%81%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            الخريطة
+          </a>
+          <a class="mini mini-wa" href="https://wa.me/201507006930?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%8A%D8%A9">احجز هنا</a>
+        </div>
+      </article>
+
+      <article class="br">
+        <div class="br-top">
+          <h3>فرع شارع الجيش</h3>
+        </div>
+        <p>شارع الجيش، برج المدينة — الدور الأول.</p>
+        <p class="hours">السبت للخميس: من 2 م لـ 10 م · الجمعة: مقفول</p>
+        <div class="br-actions">
+          <a class="mini" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B4%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            الخريطة
+          </a>
+          <a class="mini mini-wa" href="https://wa.me/201507006930?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D9%81%D8%B1%D8%B9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B4">احجز هنا</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="booking" class="book">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">الحجز</p>
+        <h2>احجز في دقيقة</h2>
+        <p class="sub">مش محتاج تنزل العيادة عشان تحجز. ابعت رسالة، وإحنا نأكدلك المعاد.</p>
+      </div>
+
+      <ol class="steps">
+        <li><b>1</b><div><strong>ابعت رسالة واتساب</strong><span>قول اسمك والفرع اللي يناسبك.</span></div></li>
+        <li><b>2</b><div><strong>اختار المعاد</strong><span>بنبعتلك أقرب المواعيد المتاحة، الصبح أو بالليل.</span></div></li>
+        <li><b>3</b><div><strong>نأكدلك الحجز</strong><span>توصلك رسالة تأكيد بالمعاد والعنوان.</span></div></li>
+      </ol>
+
+      <a class="btn btn-wa btn-lg" href="https://wa.me/201507006930?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A8%D8%B3%D9%85%D8%A9">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.56 3.75 1.53 5.28L2 22l5.02-1.68a9.8 9.8 0 0 0 5.02 1.38h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.47 2 12.04 2zm5.75 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.16-4.75-4.17-4.9-4.36-.14-.2-1.16-1.55-1.16-2.95 0-1.4.73-2.09 1-2.38.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.48.24.58.8 1.98.87 2.12.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.42.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.67.79 1.96.93.29.15.48.22.55.34.07.13.07.75-.17 1.43z"/></svg>
+        احجز على واتساب
+      </a>
+      <a class="btn btn-ghost" href="tel:+201507006930">اتصل: <bdi dir="ltr">0150 700 6930</bdi></a>
+      <p class="book-hours">بنرد من 1 م لـ 9 م · السبت للخميس</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">عيادة بسمة لطب وتجميل الأسنان</p>
+    <p>المشاية السفلية · شارع الجيش — المنصورة، الدقهلية</p>
+    <div class="flinks">
+      <a href="https://wa.me/201507006930">واتساب</a>
+      <a href="tel:+201507006930"><bdi dir="ltr">0150 700 6930</bdi></a>
+      <a href="#services">الخدمات</a>
+      <a href="#prices">الأسعار</a>
+    </div>
+    <p class="fine-print">نموذج تجريبي من VEX — كل الأسماء والأرقام والتقييمات والأسعار في الصفحة دي توضيحية، والصور مكانها فاضي عن قصد.</p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-wa" href="https://wa.me/201507006930?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A8%D8%B3%D9%85%D8%A9">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.56 3.75 1.53 5.28L2 22l5.02-1.68a9.8 9.8 0 0 0 5.02 1.38h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.47 2 12.04 2zm5.75 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.16-4.75-4.17-4.9-4.36-.14-.2-1.16-1.55-1.16-2.95 0-1.4.73-2.09 1-2.38.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.48.24.58.8 1.98.87 2.12.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.42.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.67.79 1.96.93.29.15.48.22.55.34.07.13.07.75-.17 1.43z"/></svg>
+    احجز على واتساب
+  </a>
+  <a class="call" href="tel:+201507006930" aria-label="اتصل بالعيادة">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>
